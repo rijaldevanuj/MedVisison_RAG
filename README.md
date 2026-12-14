@@ -37,8 +37,18 @@ metrics. There are no results on real data yet.
 | `src/baseline.py` | Score BiomedCLIP embeddings |
 | `tests/smoke.py` | End-to-end check without downloads |
 
+## Get started: the zip file
+Everything runs from `MedVision-RAG.zip`. Get the zip first, then follow these steps.
+
+1. Download `MedVision-RAG.zip` (ask the project owner for it if you don't have it).
+2. **Local:** extract it (Windows: right-click, then Extract All). Open the
+   extracted `MedVision-RAG` folder (the one containing `requirements.txt`) in
+   VS Code and follow "Run locally".
+3. **Colab:** don't extract it on your computer. Upload the zip and follow
+   "Run on Google Colab".
+
 ## Run locally (Windows PowerShell)
-A GPU with 4 GB memory is the target. Run from the project folder.
+A GPU with 4 GB memory is the target. Run from the extracted project folder.
 
     python -m venv .venv
     .venv\Scripts\Activate.ps1
@@ -56,8 +66,10 @@ On macOS or Linux, activate with `source .venv/bin/activate` and install torch
 with the command for your system from pytorch.org.
 
 ## Run on Google Colab
-Select a GPU runtime, upload the zip, then:
+Select a GPU runtime, then:
 
+    from google.colab import files
+    files.upload()   # choose MedVision-RAG.zip
     !unzip -q -o MedVision-RAG.zip
     %cd MedVision-RAG
     !pip install -q -r requirements.txt
