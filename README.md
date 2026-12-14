@@ -1,4 +1,4 @@
-# MedVision-RAG
+# MedVision
 
 Chest X-ray image-report retrieval on IU X-Ray (OpenI), the first stage of a
 planned evidence-grounded retrieval-augmented (RAG) system.
